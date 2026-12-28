@@ -1,32 +1,28 @@
 # C Students Record System — Student Guide
 
-## Project Overview
+# Student Record Management System using Doubly Linked List
 
-The Student Record Management System is a menu-driven application developed using the C programming language and Doubly Linked List data structure.
+## 1. Project Overview
 
-It helps users manage student records through different operations such as adding, displaying, modifying, deleting, sorting and saving student information.
+The Student Record Management System is a menu-driven console application developed using the C programming language and Doubly Linked List data structure.
 
-## Technologies Used
+This project helps users manage student information efficiently. It demonstrates important concepts of Data Structures, Pointers, Dynamic Memory Allocation, File Handling and Modular Programming.
 
-- Programming Language: C
-- Data Structure: Doubly Linked List
-- Operating System: Ubuntu Linux
-- Compiler: GCC
-- Version Control: Git and GitHub
+Student records are stored dynamically using a Doubly Linked List. Records can also be saved to a file and loaded when the application starts.
 
-## Project Features
+## 2. Features
 
-- Add student records
-- Display student records
-- Delete student records
-- Modify student information
-- Count total student records
-- Sort student records
-- Display records in reverse order
-- Save student records into a file
-- Load student records from a file
+- Add New Student Record
+- Display All Student Records
+- Modify Student Information
+- Delete Student Record
+- Count Total Student Records
+- Sort Student Records
+- Display Records in Reverse Order
+- Save Student Records to File
+- Load Student Records from File
 
-## Project File Structure
+## 3. Project Structure
 
 ```text
 Student_Record_DLL/
@@ -45,43 +41,131 @@ Student_Record_DLL/
 ├── Makefile
 ├── README.md
 └── .gitignore
+```
 
-
-## How to Compile and Run
-
-Open the Ubuntu terminal and navigate to the project directory.
-
-bash
-cd Student_Record_DLL
-
-
-Compile the project:
-
-bash
-make
-
-
-Run the application:
-
-bash
-./student
-
-
-## Data Structure Used
+## 4. Data Structure Used
 
 This project uses a Doubly Linked List.
 
 Each node contains:
+
 - Roll Number
 - Student Name
-- Percentage- Previous Node Pointer
+- Percentage
+- Previous Node Pointer
 - Next Node Pointer
 
-## Author
+### Doubly Linked List Diagram
 
-Gayatri Patil
+```text
+                       HEAD
+                         |
+                         v
+NULL <- [PREV | DATA | NEXT] <-> [PREV | DATA | NEXT] <-> [PREV | DATA | NEXT] -> NULL
+           NODE 1                  NODE 2                  NODE 3
+```
 
-## Purpose
+Each node has two pointers:
 
-This project is developed for learning and understanding C programming, file handling, pointers and Doubly Linked List operations.
+- `prev`: Stores the address of the previous node.
+- `next`: Stores the address of the next node.
+
+This allows traversal in both forward and backward directions.
+
+## 5. Functional Modules
+
+### 1. Add Record
+- Creates a new student node.
+- Accepts student details.
+- Adds the new record to the linked list.
+
+### 2. Display Records
+- Displays all student records.
+- Shows roll number, student name and percentage in table format.
+
+### 3. Modify Record
+- Searches for a student record.
+- Modifies student information.
+
+### 4. Delete Record
+- Searches for the required student record.
+- Deletes the selected record from the linked list.
+
+### 5. Count Records
+- Counts the total number of student records.
+
+### 6. Sort Records
+- Sorts student records according to the implemented sorting logic.
+
+### 7. Reverse Display
+- Displays student records in reverse order.
+
+### 8. File Handling
+- Saves student records into a file.
+- Loads previously saved student records.
+
+## 6. Compilation
+
+Open the Ubuntu terminal and navigate to the project directory.
+
+```bash
+cd ~/DLL/Student_DLL/Student_Record_DLL
+```
+
+Compile the project:
+
+```bash
+make
+```
+
+## 7. Run the Application
+
+```bash
 ./student
+```
+
+## 8. Clean Object Files
+
+```bash
+make clean
+```
+
+## 9. Rebuild the Project
+
+```bash
+make rebuild
+```
+
+## 10. Technologies Used
+
+- Programming Language: C
+- Operating System: Ubuntu Linux
+- Compiler: GCC
+- Build Tool: Make
+- Data Structure: Doubly Linked List
+- File Storage: Text File
+- Version Control: Git and GitHub
+
+## 11. Learning Outcomes
+
+This project demonstrates practical implementation of:
+
+- Structures
+- Pointers
+- Dynamic Memory Allocation
+- Doubly Linked List
+- Node Creation and Deletion
+- Searching and Sorting
+- File Handling
+- Modular Programming
+- Makefile
+- Linux Commands
+- Git and GitHub
+
+## 12. Author
+
+**Gayatri Patil**
+
+## 13. Purpose
+
+This project is developed for educational purposes to understand C programming, Data Structures, Pointers, File Handling and Doubly Linked List operations through practical implementation.
