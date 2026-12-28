@@ -1,4 +1,4 @@
-# Student Record Mana```textgement System in C
+# C Students Record System — Student Guide
 
 ## Project Overview
 
@@ -45,27 +45,27 @@ Student_Record_DLL/
 ├── Makefile
 ├── README.md
 └── .gitignore
-```
+
 
 ## How to Compile and Run
 
 Open the Ubuntu terminal and navigate to the project directory.
 
-```bash
+bash
 cd Student_Record_DLL
-```
+
 
 Compile the project:
 
-```bash
+bash
 make
-```
+
 
 Run the application:
 
-```bash
+bash
 ./student
-```
+
 
 ## Data Structure Used
 
