@@ -1,9 +1,10 @@
+
 #include "header.h"
 
 struct student *head = NULL;
 int rno = 101;
 
-int main(void)
+int main()
 {
     char choice;
 
@@ -11,75 +12,62 @@ int main(void)
 
     while (1)
     {
-        printf("\n========================================\n");
-        printf("     STUDENT RECORD MANAGEMENT SYSTEM\n");
-        printf("========================================\n");
-        printf("[A] Add Student\n");
-        printf("[D] Delete Student\n");
-        printf("[M] Modify Student\n");
-        printf("[S] Show All Students\n");
-        printf("[T] Sort Students\n");
-        printf("[R] Reverse Display\n");
-        printf("[V] Save Records\n");
-        printf("[E] Exit\n");
-        printf("========================================\n");
+        printf("\n--- STUDENT RECORD MANAGEMENT ---\n");
+        printf("A. Add Student\n");
+        printf("D. Delete Student\n");
+        printf("M. Modify Student\n");
+        printf("S. Show Students\n");
+        printf("T. Sort Students\n");
+        printf("R. Reverse Display\n");
+        printf("V. Save Records\n");
+        printf("E. Exit\n");
+
         printf("Enter your choice: ");
-
-        if (scanf(" %c", &choice) != 1)
-            break;
-
-        choice = (char)toupper((unsigned char)choice);
+        scanf(" %c", &choice);
 
         switch (choice)
         {
             case 'A':
+            case 'a':
                 add_end();
                 break;
+
             case 'D':
+            case 'd':
                 delete_record();
                 break;
+
             case 'M':
+            case 'm':
                 modify_record();
                 break;
+
             case 'S':
+            case 's':
                 print_records();
                 break;
+
             case 'T':
+            case 't':
                 sort_records();
                 break;
+
             case 'R':
+            case 'r':
                 reverse_display();
                 break;
+
             case 'V':
+            case 'v':
                 save_records();
                 break;
-            case 'E':
-            {
-                char answer;
-                printf("\n[S] Save changes and exit\n");
-                printf("[E] Exit without saving\n");
-                printf("[C] Cancel and return to main menu\n");
-                printf("Enter choice: ");
-                scanf(" %c", &answer);
-                answer = (char)toupper((unsigned char)answer);
 
-                if (answer == 'S')
-                {
-                    save_records();
-                    printf("Thank you for using the Student Record System.\n");
-                    return 0;
-                }
-                else if (answer == 'E')
-                {
-                    printf("Exiting without saving changes.\n");
-                    return 0;
-                }
-                else if (answer == 'C')
-                    printf("Exit cancelled. Returning to main menu.\n");
-                else
-                    printf("Invalid choice. Returning to main menu.\n");
-                break;
-            }
+            case 'E':
+            case 'e':
+                save_records();
+                printf("Thank you!\n");
+                return 0;
+
             default:
                 printf("Invalid choice!\n");
         }
