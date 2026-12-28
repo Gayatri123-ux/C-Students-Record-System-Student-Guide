@@ -1,50 +1,54 @@
+
 #include "header.h"
 
 void load_records(void)
 {
     FILE *fp;
-    int roll, max_roll = 100;
-    char name[NAME_SIZE];
-    float percentage;
     struct student *temp, *last = NULL;
 
-    fp = fopen(DATA_FILE, "r");
+    fp = fopen("student.txt", "r");
+
     if (fp == NULL)
     {
-        printf("No previous data file. A new file will be created when you save.\n");
+        printf("File not found\n");
         return;
     }
 
-    while (fscanf(fp, "%d %49s %f", &roll, name, &percentage) == 3)
+    while (1)
     {
-        if (percentage < 0 || percentage > 100)
-            continue;
+        temp = malloc(sizeof(struct student));
 
-        temp = (struct student *)malloc(sizeof(struct student));
         if (temp == NULL)
         {
-            printf("Memory allocation failed while loading records.\n");
+            printf("Memory allocation failed\n");
             break;
         }
 
-        temp->roll = roll;
-        strcpy(temp->name, name);
-        temp->percentage = percentage;
+        if (fscanf(fp, "%d %49s %f",
+                   &temp->roll,
+                   temp->name,
+                   &temp->percentage) != 3)
+        {
+            free(temp);
+            break;
+        }
+
         temp->prev = last;
         temp->next = NULL;
 
         if (head == NULL)
+        {
             head = temp;
+        }
         else
+        {
             last->next = temp;
+        }
 
         last = temp;
-
-        if (roll > max_roll)
-            max_roll = roll;
     }
 
     fclose(fp);
-    rno = max_roll + 1;
-    printf("Records loaded successfully.\n");
+
+    printf("Records loaded successfully\n");
 }
