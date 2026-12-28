@@ -1,12 +1,11 @@
+
 #ifndef HEADER_H
 #define HEADER_H
 
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <ctype.h>
 
-#define DATA_FILE "student.txt"
 #define NAME_SIZE 50
 
 struct student
@@ -14,6 +13,7 @@ struct student
     int roll;
     char name[NAME_SIZE];
     float percentage;
+
     struct student *prev;
     struct student *next;
 };
