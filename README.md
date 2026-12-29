@@ -1,4 +1,3 @@
-<img width="1496" height="755" alt="image" src="https://github.com/user-attachments/assets/47b94ab3-cb5e-47b6-8734-85916652b85e" /># C Students Record System — Student Guide
 
 # Student Record Management System using Doubly Linked List
 
