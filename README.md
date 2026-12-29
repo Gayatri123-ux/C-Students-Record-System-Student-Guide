@@ -1,4 +1,4 @@
-# C Students Record System — Student Guide
+<img width="1496" height="755" alt="image" src="https://github.com/user-attachments/assets/47b94ab3-cb5e-47b6-8734-85916652b85e" /># C Students Record System — Student Guide
 
 # Student Record Management System using Doubly Linked List
 
@@ -55,15 +55,8 @@ Each node contains:
 - Previous Node Pointer
 - Next Node Pointer
 
-### Doubly Linked List Diagram
-
-```text
-                       HEAD
-                         |
-                         v
-NULL <- [PREV | DATA | NEXT] <-> [PREV | DATA | NEXT] <-> [PREV | DATA | NEXT] -> NULL
-           NODE 1                  NODE 2                  NODE 3
-```
+  ## <img width="1774" height="887" alt="Doubly Linked List Diagram" src="https://github.com/user-attachments/assets/44e7af0b-50b7-4be9-a38b-cce1eafdd36b" />
+Double linked list:
 
 Each node has two pointers:
 
